@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FreelanceMarketplace.Tests/FreelanceMarketplace.Tests.csproj" />
+  <Project Path="FreelanceMarketplace/FreelanceMarketplace.csproj" />
+</Solution>
