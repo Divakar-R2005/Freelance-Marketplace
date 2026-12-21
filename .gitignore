@@ -17,6 +17,7 @@ publish/
 # Test & Coverlet Coverage Results
 TestResults/
 coveragereport/
+TestCoverageReport/
 coverage*.xml
 *.trx
 *.coverage
